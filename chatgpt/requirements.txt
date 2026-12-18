@@ -1,0 +1,10 @@
+jupyter
+nbconvert
+ipykernel
+numpy
+pandas
+openpyxl
+scikit-learn
+xgboost
+matplotlib
+seaborn

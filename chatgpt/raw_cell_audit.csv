@@ -1,0 +1,158 @@
+excel_row,cell,column,kind,cell_type,raw_value
+8,C8,C,marker token,s,n/a
+13,B13,B,marker token,s,?
+14,B14,B,marker token,s,missing
+14,F14,F,marker token,s, missing 
+19,B19,B,marker token,s,null
+29,C29,C,marker token,s,None
+32,C32,C,marker token,s,?
+36,E36,E,marker token,s,N/A
+42,C42,C,marker token,s,-999
+46,C46,C,marker token,s,n/a
+68,F68,F,marker token,s, missing 
+71,E71,E,marker token,s,N/A
+84,F84,F,marker token,s, missing 
+85,B85,B,marker token,s,N/A
+89,F89,F,marker token,s, missing 
+90,A90,A,marker token,s,? 
+93,B93,B,marker token,s,?
+98,B98,B,marker token,s,N/A
+100,E100,E,marker token,s,N/A
+111,E111,E,marker token,s,N/A
+119,F119,F,marker token,s, missing 
+122,C122,C,marker token,s,n/a
+126,E126,E,marker token,s,N/A
+128,A128,A,marker token,s,? 
+142,A142,A,marker token,s,? 
+150,B150,B,marker token,s,null
+152,F152,F,marker token,s, missing 
+161,C161,C,marker token,s,-999
+168,A168,A,marker token,s,? 
+170,A170,A,marker token,s,? 
+180,E180,E,marker token,s,N/A
+181,C181,C,marker token,s,n/a
+192,E192,E,marker token,s,N/A
+193,B193,B,marker token,s,N/A
+207,E207,E,marker token,s,N/A
+216,E216,E,marker token,s,N/A
+217,E217,E,marker token,s,N/A
+219,E219,E,marker token,s,N/A
+226,B226,B,marker token,s,?
+231,B231,B,marker token,s,N/A
+233,F233,F,marker token,s, missing 
+247,C247,C,marker token,s,None
+255,B255,B,marker token,s,null
+262,A262,A,marker token,s,? 
+266,B266,B,marker token,s,?
+266,C266,C,marker token,s,-999
+269,C269,C,marker token,s,-999
+272,C272,C,marker token,s,-999
+274,E274,E,marker token,s,N/A
+284,C284,C,marker token,s,n/a
+285,E285,E,marker token,s,N/A
+289,E289,E,marker token,s,N/A
+290,B290,B,marker token,s,N/A
+299,B299,B,marker token,s,?
+300,B300,B,marker token,s,?
+309,B309,B,marker token,s,missing
+311,F311,F,marker token,s, missing 
+314,C314,C,marker token,s,n/a
+317,C317,C,marker token,s,?
+319,A319,A,marker token,s,? 
+320,F320,F,marker token,s, missing 
+321,E321,E,marker token,s,N/A
+328,A328,A,marker token,s,? 
+343,A343,A,marker token,s,? 
+345,C345,C,marker token,s,n/a
+346,C346,C,marker token,s,None
+347,B347,B,marker token,s,missing
+369,A369,A,marker token,s,? 
+375,F375,F,marker token,s, missing 
+376,E376,E,marker token,s,N/A
+378,A378,A,marker token,s,? 
+379,E379,E,marker token,s,N/A
+380,C380,C,marker token,s,?
+382,F382,F,marker token,s, missing 
+394,C394,C,marker token,s,None
+395,F395,F,marker token,s, missing 
+400,A400,A,marker token,s,? 
+405,E405,E,marker token,s,N/A
+406,F406,F,marker token,s, missing 
+407,F407,F,marker token,s, missing 
+410,E410,E,marker token,s,N/A
+412,F412,F,marker token,s, missing 
+415,A415,A,marker token,s,? 
+419,C419,C,marker token,s,n/a
+422,B422,B,marker token,s,N/A
+423,E423,E,marker token,s,N/A
+424,E424,E,marker token,s,N/A
+427,A427,A,marker token,s,? 
+427,E427,E,marker token,s,N/A
+428,F428,F,marker token,s, missing 
+430,B430,B,marker token,s,?
+430,E430,E,marker token,s,N/A
+440,E440,E,marker token,s,N/A
+451,B451,B,marker token,s,null
+452,A452,A,marker token,s,? 
+460,E460,E,marker token,s,N/A
+462,E462,E,marker token,s,N/A
+464,B464,B,marker token,s,?
+471,B471,B,marker token,s,null
+477,E477,E,marker token,s,N/A
+478,B478,B,marker token,s,missing
+478,E478,E,marker token,s,N/A
+480,A480,A,marker token,s,? 
+482,C482,C,marker token,s,-999
+494,C494,C,marker token,s,-999
+502,A502,A,marker token,s,? 
+504,E504,E,marker token,s,N/A
+506,E506,E,marker token,s,N/A
+507,F507,F,marker token,s, missing 
+508,E508,E,marker token,s,N/A
+517,E517,E,marker token,s,N/A
+519,E519,E,marker token,s,N/A
+531,B531,B,marker token,s,?
+535,E535,E,marker token,s,N/A
+538,B538,B,marker token,s,N/A
+542,A542,A,marker token,s,? 
+547,A547,A,marker token,s,? 
+548,B548,B,marker token,s,N/A
+552,B552,B,marker token,s,N/A
+561,C561,C,marker token,s,None
+565,C565,C,marker token,s,None
+565,E565,E,marker token,s,N/A
+568,E568,E,marker token,s,N/A
+573,B573,B,marker token,s,null
+574,C574,C,marker token,s,None
+576,E576,E,marker token,s,N/A
+592,A592,A,marker token,s,? 
+592,E592,E,marker token,s,N/A
+602,E602,E,marker token,s,N/A
+605,A605,A,marker token,s,? 
+607,F607,F,marker token,s, missing 
+614,A614,A,marker token,s,? 
+628,B628,B,marker token,s,?
+633,B633,B,marker token,s,?
+633,E633,E,marker token,s,N/A
+640,B640,B,marker token,s,missing
+641,E641,E,marker token,s,N/A
+648,B648,B,marker token,s,missing
+648,C648,C,marker token,s,-999
+649,E649,E,marker token,s,N/A
+653,A653,A,marker token,s,? 
+654,B654,B,marker token,s,missing
+654,C654,C,marker token,s,None
+655,E655,E,marker token,s,N/A
+657,B657,B,marker token,s,missing
+678,F678,F,marker token,s, missing 
+691,A691,A,marker token,s,? 
+698,A698,A,marker token,s,? 
+714,E714,E,marker token,s,N/A
+718,E718,E,marker token,s,N/A
+726,C726,C,marker token,s,n/a
+729,F729,F,marker token,s, missing 
+730,E730,E,marker token,s,N/A
+748,E748,E,marker token,s,N/A
+752,C752,C,marker token,s,-999
+764,C764,C,marker token,s,?
+777,F777,F,marker token,s, missing 

@@ -1,0 +1,1203 @@
+{
+  "seed": 719,
+  "workbook": "../data/MLNN_assignment_data_2026A.xlsx",
+  "record_count": 776,
+  "unique_raw_groups": 768,
+  "shared_validation_groups": 105,
+  "shared_validation_records": 106,
+  "raw_cell_audit_counts": [
+    {
+      "column": "A",
+      "kind": "marker token",
+      "raw_value": "? ",
+      "count": 25
+    },
+    {
+      "column": "B",
+      "kind": "marker token",
+      "raw_value": "?",
+      "count": 11
+    },
+    {
+      "column": "B",
+      "kind": "marker token",
+      "raw_value": "N/A",
+      "count": 9
+    },
+    {
+      "column": "B",
+      "kind": "marker token",
+      "raw_value": "missing",
+      "count": 8
+    },
+    {
+      "column": "B",
+      "kind": "marker token",
+      "raw_value": "null",
+      "count": 6
+    },
+    {
+      "column": "C",
+      "kind": "marker token",
+      "raw_value": "-999",
+      "count": 9
+    },
+    {
+      "column": "C",
+      "kind": "marker token",
+      "raw_value": "?",
+      "count": 4
+    },
+    {
+      "column": "C",
+      "kind": "marker token",
+      "raw_value": "None",
+      "count": 8
+    },
+    {
+      "column": "C",
+      "kind": "marker token",
+      "raw_value": "n/a",
+      "count": 9
+    },
+    {
+      "column": "E",
+      "kind": "marker token",
+      "raw_value": "N/A",
+      "count": 47
+    },
+    {
+      "column": "F",
+      "kind": "marker token",
+      "raw_value": " missing ",
+      "count": 21
+    }
+  ],
+  "successfully_parsed_text_flags": {
+    "feature_text_total": 396,
+    "target_text_total": 326,
+    "by_field": {
+      "BMI": 85,
+      "BloodPressure": 67,
+      "DiabetesPedigreeFunction": 119,
+      "Glucose": 66,
+      "Insulin": 16,
+      "Outcome": 326,
+      "Pregnancies": 43
+    }
+  },
+  "selection_for_featured_errors": {
+    "81_19": {
+      "family": "forest",
+      "mode": "random_search",
+      "training_cv_balanced_accuracy": 0.7183021896576884
+    },
+    "68_32": {
+      "family": "forest",
+      "mode": "random_search",
+      "training_cv_balanced_accuracy": 0.7151321092700403
+    }
+  },
+  "fits": {
+    "81_19": {
+      "forest": {
+        "default": {
+          "Balanced Accuracy": 0.7839068825910931,
+          "PR AUC": 0.8202041526810082,
+          "Accuracy": 0.8163265306122449,
+          "Precision": 0.7777777777777778,
+          "Recall": 0.6730769230769231,
+          "Specificity": 0.8947368421052632,
+          "F1": 0.7216494845360825,
+          "ROC AUC": 0.8658906882591093,
+          "Negative Predictive Value": 0.8333333333333334,
+          "Brier Score": 0.13752585034013606,
+          "TN": 85,
+          "FP": 10,
+          "FN": 17,
+          "TP": 35,
+          "training_cv_balanced_accuracy": 0.7072154635453869,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "bootstrap": true,
+              "ccp_alpha": 0.0,
+              "class_weight": "No class weighting",
+              "criterion": "gini",
+              "max_depth": "Unlimited",
+              "max_features": "sqrt",
+              "max_leaf_nodes": "Unlimited",
+              "max_samples": "All available training samples",
+              "min_impurity_decrease": 0.0,
+              "min_samples_leaf": 1,
+              "min_samples_split": 2,
+              "min_weight_fraction_leaf": 0.0,
+              "monotonic_cst": "Not applicable or not set",
+              "n_estimators": 100,
+              "n_jobs": 1,
+              "oob_score": false,
+              "random_state": 719,
+              "verbose": 0,
+              "warm_start": false
+            },
+            "fitted_tree_count": 100
+          },
+          "named_importances": {
+            "Pregnancies": 0.0717363020031072,
+            "Glucose": 0.23316358767719284,
+            "BloodPressure": 0.07404081409828887,
+            "SkinThickness": 0.09008967229755635,
+            "Insulin": 0.13977147590985417,
+            "BMI": 0.13847985777538502,
+            "DiabetesPedigreeFunction": 0.1007272390850722,
+            "Age": 0.10636422780876117,
+            "Pregnancies_missing": 0.0026764987406278553,
+            "Glucose_missing": 0.004285669552840765,
+            "BloodPressure_missing": 0.008223221706799021,
+            "SkinThickness_missing": 0.011816923450618175,
+            "Insulin_missing": 0.014517618887648149,
+            "BMI_missing": 0.0034571833762031736,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.000649707630045165
+          }
+        },
+        "random_search": {
+          "Balanced Accuracy": 0.7445344129554656,
+          "PR AUC": 0.8136871531130918,
+          "Accuracy": 0.782312925170068,
+          "Precision": 0.7272727272727273,
+          "Recall": 0.6153846153846154,
+          "Specificity": 0.8736842105263158,
+          "F1": 0.6666666666666666,
+          "ROC AUC": 0.8611336032388665,
+          "Negative Predictive Value": 0.8058252427184466,
+          "Brier Score": 0.14018027861114726,
+          "TN": 83,
+          "FP": 12,
+          "FN": 20,
+          "TP": 32,
+          "training_cv_balanced_accuracy": 0.7183021896576884,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "bootstrap": true,
+              "ccp_alpha": 0.0,
+              "class_weight": "No class weighting",
+              "criterion": "gini",
+              "max_depth": 8,
+              "max_features": 1.0,
+              "max_leaf_nodes": "Unlimited",
+              "max_samples": "All available training samples",
+              "min_impurity_decrease": 0.0,
+              "min_samples_leaf": 4,
+              "min_samples_split": 10,
+              "min_weight_fraction_leaf": 0.0,
+              "monotonic_cst": "Not applicable or not set",
+              "n_estimators": 100,
+              "n_jobs": 1,
+              "oob_score": false,
+              "random_state": 719,
+              "verbose": 0,
+              "warm_start": false
+            },
+            "fitted_tree_count": 100
+          },
+          "named_importances": {
+            "Pregnancies": 0.04689695665454969,
+            "Glucose": 0.4322477144662028,
+            "BloodPressure": 0.040873460233632954,
+            "SkinThickness": 0.05255495251294402,
+            "Insulin": 0.07708839039049468,
+            "BMI": 0.16371094847238707,
+            "DiabetesPedigreeFunction": 0.07810592882289598,
+            "Age": 0.08464273553398767,
+            "Pregnancies_missing": 3.568516717788311e-05,
+            "Glucose_missing": 0.00025341663628281215,
+            "BloodPressure_missing": 0.0042998749754403895,
+            "SkinThickness_missing": 0.007393534894582056,
+            "Insulin_missing": 0.011896401239421947,
+            "BMI_missing": 0.0,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.0
+          }
+        }
+      },
+      "xgboost": {
+        "default": {
+          "Balanced Accuracy": 0.8022267206477733,
+          "PR AUC": 0.8012966628651914,
+          "Accuracy": 0.8231292517006803,
+          "Precision": 0.76,
+          "Recall": 0.7307692307692307,
+          "Specificity": 0.8736842105263158,
+          "F1": 0.7450980392156863,
+          "ROC AUC": 0.8696356275303644,
+          "Negative Predictive Value": 0.8556701030927835,
+          "Brier Score": 0.13681486248970032,
+          "TN": 83,
+          "FP": 12,
+          "FN": 14,
+          "TP": 38,
+          "training_cv_balanced_accuracy": 0.6942288196124513,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "objective": "binary:logistic",
+              "base_score": "[3.460803E-1]",
+              "booster": "gbtree",
+              "callbacks": "No callbacks",
+              "colsample_bylevel": 1,
+              "colsample_bynode": 1,
+              "colsample_bytree": 1,
+              "device": "cpu",
+              "early_stopping_rounds": "Early stopping disabled",
+              "enable_categorical": false,
+              "eval_metric": "logloss",
+              "feature_types": "No feature types supplied",
+              "feature_weights": "No feature weights supplied",
+              "gamma": 0,
+              "grow_policy": "depthwise",
+              "importance_type": "Not applicable or not exposed by native config",
+              "interaction_constraints": "No interaction constraints",
+              "learning_rate": 0.300000012,
+              "max_bin": 256,
+              "max_cat_threshold": 64,
+              "max_cat_to_onehot": 4,
+              "max_delta_step": 0,
+              "max_depth": 6,
+              "max_leaves": 0,
+              "min_child_weight": 1,
+              "missing": "NaN",
+              "monotone_constraints": "No monotone constraints",
+              "multi_strategy": "one_output_per_tree",
+              "n_estimators": 100,
+              "n_jobs": 1,
+              "num_parallel_tree": 1,
+              "random_state": 719,
+              "reg_alpha": 0,
+              "reg_lambda": 1,
+              "sampling_method": "uniform",
+              "scale_pos_weight": 1,
+              "subsample": 1,
+              "tree_method": "auto",
+              "validate_parameters": 1,
+              "verbosity": "Not applicable or not exposed by native config",
+              "nthread": 1
+            },
+            "fitted_boosting_rounds": 100,
+            "native_booster_config": {
+              "learner": {
+                "generic_param": {
+                  "device": "cpu",
+                  "fail_on_invalid_gpu_id": "0",
+                  "n_jobs": "1",
+                  "nthread": "1",
+                  "random_state": "719",
+                  "seed": "719",
+                  "seed_per_iteration": "0",
+                  "validate_parameters": "1"
+                },
+                "gradient_booster": {
+                  "gbtree_model_param": {
+                    "num_parallel_tree": "1",
+                    "num_trees": "100"
+                  },
+                  "gbtree_train_param": {
+                    "process_type": "default",
+                    "tree_method": "auto",
+                    "updater": "grow_quantile_histmaker",
+                    "updater_seq": "grow_quantile_histmaker"
+                  },
+                  "name": "gbtree",
+                  "specified_updater": false,
+                  "tree_train_param": {
+                    "alpha": "0",
+                    "cache_opt": "1",
+                    "colsample_bylevel": "1",
+                    "colsample_bynode": "1",
+                    "colsample_bytree": "1",
+                    "eta": "0.300000012",
+                    "gamma": "0",
+                    "grow_policy": "depthwise",
+                    "interaction_constraints": "",
+                    "lambda": "1",
+                    "learning_rate": "0.300000012",
+                    "max_bin": "256",
+                    "max_cat_threshold": "64",
+                    "max_cat_to_onehot": "4",
+                    "max_delta_step": "0",
+                    "max_depth": "6",
+                    "max_leaves": "0",
+                    "min_child_weight": "1",
+                    "min_split_loss": "0",
+                    "monotone_constraints": "()",
+                    "refresh_leaf": "1",
+                    "reg_alpha": "0",
+                    "reg_lambda": "1",
+                    "sampling_method": "uniform",
+                    "sketch_ratio": "2",
+                    "sparse_threshold": "0.20000000000000001",
+                    "subsample": "1"
+                  },
+                  "updater": [
+                    {
+                      "hist_train_param": {
+                        "debug_synchronize": "0",
+                        "extmem_single_page": "0",
+                        "max_cached_hist_node": "18446744073709551615"
+                      },
+                      "name": "grow_quantile_histmaker"
+                    }
+                  ]
+                },
+                "learner_model_param": {
+                  "base_score": "[3.460803E-1]",
+                  "boost_from_average": "1",
+                  "num_class": "0",
+                  "num_feature": "16",
+                  "num_target": "1"
+                },
+                "learner_train_param": {
+                  "booster": "gbtree",
+                  "disable_default_eval_metric": "0",
+                  "multi_strategy": "one_output_per_tree",
+                  "objective": "binary:logistic"
+                },
+                "metrics": [
+                  {
+                    "name": "logloss"
+                  }
+                ],
+                "objective": {
+                  "name": "binary:logistic",
+                  "reg_loss_param": {
+                    "scale_pos_weight": "1"
+                  }
+                }
+              },
+              "version": [
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          "named_importances": {
+            "Pregnancies": 0.07730467617511749,
+            "Glucose": 0.2176235467195511,
+            "BloodPressure": 0.053513407707214355,
+            "SkinThickness": 0.05994410812854767,
+            "Insulin": 0.08194470405578613,
+            "BMI": 0.10570798814296722,
+            "DiabetesPedigreeFunction": 0.07902049273252487,
+            "Age": 0.08112214505672455,
+            "Pregnancies_missing": 0.0,
+            "Glucose_missing": 0.0,
+            "BloodPressure_missing": 0.05735648423433304,
+            "SkinThickness_missing": 0.0924411192536354,
+            "Insulin_missing": 0.0940212681889534,
+            "BMI_missing": 0.0,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.0
+          }
+        },
+        "random_search": {
+          "Balanced Accuracy": 0.8171052631578948,
+          "PR AUC": 0.8393615425955284,
+          "Accuracy": 0.8367346938775511,
+          "Precision": 0.78,
+          "Recall": 0.75,
+          "Specificity": 0.8842105263157894,
+          "F1": 0.7647058823529411,
+          "ROC AUC": 0.8912955465587046,
+          "Negative Predictive Value": 0.865979381443299,
+          "Brier Score": 0.12094248831272125,
+          "TN": 84,
+          "FP": 11,
+          "FN": 13,
+          "TP": 39,
+          "training_cv_balanced_accuracy": 0.7138072855464159,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "objective": "binary:logistic",
+              "base_score": "[3.460803E-1]",
+              "booster": "gbtree",
+              "callbacks": "No callbacks",
+              "colsample_bylevel": 1,
+              "colsample_bynode": 1,
+              "colsample_bytree": 0.7,
+              "device": "cpu",
+              "early_stopping_rounds": "Early stopping disabled",
+              "enable_categorical": false,
+              "eval_metric": "logloss",
+              "feature_types": "No feature types supplied",
+              "feature_weights": "No feature weights supplied",
+              "gamma": 0,
+              "grow_policy": "depthwise",
+              "importance_type": "Not applicable or not exposed by native config",
+              "interaction_constraints": "No interaction constraints",
+              "learning_rate": 0.1,
+              "max_bin": 256,
+              "max_cat_threshold": 64,
+              "max_cat_to_onehot": 4,
+              "max_delta_step": 0,
+              "max_depth": 8,
+              "max_leaves": 0,
+              "min_child_weight": 1,
+              "missing": "NaN",
+              "monotone_constraints": "No monotone constraints",
+              "multi_strategy": "one_output_per_tree",
+              "n_estimators": 50,
+              "n_jobs": 1,
+              "num_parallel_tree": 1,
+              "random_state": 719,
+              "reg_alpha": 0,
+              "reg_lambda": 1,
+              "sampling_method": "uniform",
+              "scale_pos_weight": 1,
+              "subsample": 0.85,
+              "tree_method": "auto",
+              "validate_parameters": 1,
+              "verbosity": "Not applicable or not exposed by native config",
+              "nthread": 1
+            },
+            "fitted_boosting_rounds": 50,
+            "native_booster_config": {
+              "learner": {
+                "generic_param": {
+                  "device": "cpu",
+                  "fail_on_invalid_gpu_id": "0",
+                  "n_jobs": "1",
+                  "nthread": "1",
+                  "random_state": "719",
+                  "seed": "719",
+                  "seed_per_iteration": "0",
+                  "validate_parameters": "1"
+                },
+                "gradient_booster": {
+                  "gbtree_model_param": {
+                    "num_parallel_tree": "1",
+                    "num_trees": "50"
+                  },
+                  "gbtree_train_param": {
+                    "process_type": "default",
+                    "tree_method": "auto",
+                    "updater": "grow_quantile_histmaker",
+                    "updater_seq": "grow_quantile_histmaker"
+                  },
+                  "name": "gbtree",
+                  "specified_updater": false,
+                  "tree_train_param": {
+                    "alpha": "0",
+                    "cache_opt": "1",
+                    "colsample_bylevel": "1",
+                    "colsample_bynode": "1",
+                    "colsample_bytree": "0.699999988",
+                    "eta": "0.100000001",
+                    "gamma": "0",
+                    "grow_policy": "depthwise",
+                    "interaction_constraints": "",
+                    "lambda": "1",
+                    "learning_rate": "0.100000001",
+                    "max_bin": "256",
+                    "max_cat_threshold": "64",
+                    "max_cat_to_onehot": "4",
+                    "max_delta_step": "0",
+                    "max_depth": "8",
+                    "max_leaves": "0",
+                    "min_child_weight": "1",
+                    "min_split_loss": "0",
+                    "monotone_constraints": "()",
+                    "refresh_leaf": "1",
+                    "reg_alpha": "0",
+                    "reg_lambda": "1",
+                    "sampling_method": "uniform",
+                    "sketch_ratio": "2",
+                    "sparse_threshold": "0.20000000000000001",
+                    "subsample": "0.850000024"
+                  },
+                  "updater": [
+                    {
+                      "hist_train_param": {
+                        "debug_synchronize": "0",
+                        "extmem_single_page": "0",
+                        "max_cached_hist_node": "18446744073709551615"
+                      },
+                      "name": "grow_quantile_histmaker"
+                    }
+                  ]
+                },
+                "learner_model_param": {
+                  "base_score": "[3.460803E-1]",
+                  "boost_from_average": "1",
+                  "num_class": "0",
+                  "num_feature": "16",
+                  "num_target": "1"
+                },
+                "learner_train_param": {
+                  "booster": "gbtree",
+                  "disable_default_eval_metric": "0",
+                  "multi_strategy": "one_output_per_tree",
+                  "objective": "binary:logistic"
+                },
+                "metrics": [
+                  {
+                    "name": "logloss"
+                  }
+                ],
+                "objective": {
+                  "name": "binary:logistic",
+                  "reg_loss_param": {
+                    "scale_pos_weight": "1"
+                  }
+                }
+              },
+              "version": [
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          "named_importances": {
+            "Pregnancies": 0.07032360881567001,
+            "Glucose": 0.18773554265499115,
+            "BloodPressure": 0.06441506743431091,
+            "SkinThickness": 0.06965845078229904,
+            "Insulin": 0.09979686886072159,
+            "BMI": 0.11388527601957321,
+            "DiabetesPedigreeFunction": 0.07251568138599396,
+            "Age": 0.08797270804643631,
+            "Pregnancies_missing": 0.0,
+            "Glucose_missing": 0.005697231274098158,
+            "BloodPressure_missing": 0.09542369842529297,
+            "SkinThickness_missing": 0.06753723323345184,
+            "Insulin_missing": 0.06503867357969284,
+            "BMI_missing": 0.0,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.0
+          }
+        }
+      }
+    },
+    "68_32": {
+      "forest": {
+        "default": {
+          "Balanced Accuracy": 0.7238505747126437,
+          "PR AUC": 0.754194796253214,
+          "Accuracy": 0.7611336032388664,
+          "Precision": 0.6842105263157895,
+          "Recall": 0.5977011494252874,
+          "Specificity": 0.85,
+          "F1": 0.6380368098159509,
+          "ROC AUC": 0.835344827586207,
+          "Negative Predictive Value": 0.7953216374269005,
+          "Brier Score": 0.15498825910931174,
+          "TN": 136,
+          "FP": 24,
+          "FN": 35,
+          "TP": 52,
+          "training_cv_balanced_accuracy": 0.7036983131810718,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "bootstrap": true,
+              "ccp_alpha": 0.0,
+              "class_weight": "No class weighting",
+              "criterion": "gini",
+              "max_depth": "Unlimited",
+              "max_features": "sqrt",
+              "max_leaf_nodes": "Unlimited",
+              "max_samples": "All available training samples",
+              "min_impurity_decrease": 0.0,
+              "min_samples_leaf": 1,
+              "min_samples_split": 2,
+              "min_weight_fraction_leaf": 0.0,
+              "monotonic_cst": "Not applicable or not set",
+              "n_estimators": 100,
+              "n_jobs": 1,
+              "oob_score": false,
+              "random_state": 719,
+              "verbose": 0,
+              "warm_start": false
+            },
+            "fitted_tree_count": 100
+          },
+          "named_importances": {
+            "Pregnancies": 0.0679348809375093,
+            "Glucose": 0.2218087772347294,
+            "BloodPressure": 0.07892624439071826,
+            "SkinThickness": 0.08723366137987541,
+            "Insulin": 0.13716250345640277,
+            "BMI": 0.1418379086118336,
+            "DiabetesPedigreeFunction": 0.09894208592288603,
+            "Age": 0.1220891972910012,
+            "Pregnancies_missing": 0.0024306078909094265,
+            "Glucose_missing": 0.006450139685678102,
+            "BloodPressure_missing": 0.00695508718301307,
+            "SkinThickness_missing": 0.013131275084287604,
+            "Insulin_missing": 0.011812144926213852,
+            "BMI_missing": 0.002086608389100711,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.0011988776158412986
+          }
+        },
+        "random_search": {
+          "Balanced Accuracy": 0.764080459770115,
+          "PR AUC": 0.7919106104452638,
+          "Accuracy": 0.7894736842105263,
+          "Precision": 0.7108433734939759,
+          "Recall": 0.6781609195402298,
+          "Specificity": 0.85,
+          "F1": 0.6941176470588235,
+          "ROC AUC": 0.8441810344827586,
+          "Negative Predictive Value": 0.8292682926829268,
+          "Brier Score": 0.14872790362154864,
+          "TN": 136,
+          "FP": 24,
+          "FN": 28,
+          "TP": 59,
+          "training_cv_balanced_accuracy": 0.7151321092700403,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "bootstrap": true,
+              "ccp_alpha": 0.0,
+              "class_weight": "No class weighting",
+              "criterion": "gini",
+              "max_depth": 8,
+              "max_features": 0.7,
+              "max_leaf_nodes": "Unlimited",
+              "max_samples": "All available training samples",
+              "min_impurity_decrease": 0.0,
+              "min_samples_leaf": 4,
+              "min_samples_split": 5,
+              "min_weight_fraction_leaf": 0.0,
+              "monotonic_cst": "Not applicable or not set",
+              "n_estimators": 200,
+              "n_jobs": 1,
+              "oob_score": false,
+              "random_state": 719,
+              "verbose": 0,
+              "warm_start": false
+            },
+            "fitted_tree_count": 200
+          },
+          "named_importances": {
+            "Pregnancies": 0.05297356816362518,
+            "Glucose": 0.35213266943346666,
+            "BloodPressure": 0.04654538910566829,
+            "SkinThickness": 0.06421823750222554,
+            "Insulin": 0.12267871524553121,
+            "BMI": 0.14440679249264998,
+            "DiabetesPedigreeFunction": 0.08533150770884353,
+            "Age": 0.114609870725475,
+            "Pregnancies_missing": 0.0,
+            "Glucose_missing": 0.0005919669023943369,
+            "BloodPressure_missing": 0.0015259245007365437,
+            "SkinThickness_missing": 0.006719453327574324,
+            "Insulin_missing": 0.008253249577820868,
+            "BMI_missing": 1.2655313988476378e-05,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.0
+          }
+        }
+      },
+      "xgboost": {
+        "default": {
+          "Balanced Accuracy": 0.7437140804597702,
+          "PR AUC": 0.731414529491203,
+          "Accuracy": 0.7732793522267206,
+          "Precision": 0.691358024691358,
+          "Recall": 0.6436781609195402,
+          "Specificity": 0.84375,
+          "F1": 0.6666666666666666,
+          "ROC AUC": 0.8225574712643677,
+          "Negative Predictive Value": 0.8132530120481928,
+          "Brier Score": 0.17919309437274933,
+          "TN": 135,
+          "FP": 25,
+          "FN": 31,
+          "TP": 56,
+          "training_cv_balanced_accuracy": 0.6631153903567697,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "objective": "binary:logistic",
+              "base_score": "[3.4515366E-1]",
+              "booster": "gbtree",
+              "callbacks": "No callbacks",
+              "colsample_bylevel": 1,
+              "colsample_bynode": 1,
+              "colsample_bytree": 1,
+              "device": "cpu",
+              "early_stopping_rounds": "Early stopping disabled",
+              "enable_categorical": false,
+              "eval_metric": "logloss",
+              "feature_types": "No feature types supplied",
+              "feature_weights": "No feature weights supplied",
+              "gamma": 0,
+              "grow_policy": "depthwise",
+              "importance_type": "Not applicable or not exposed by native config",
+              "interaction_constraints": "No interaction constraints",
+              "learning_rate": 0.300000012,
+              "max_bin": 256,
+              "max_cat_threshold": 64,
+              "max_cat_to_onehot": 4,
+              "max_delta_step": 0,
+              "max_depth": 6,
+              "max_leaves": 0,
+              "min_child_weight": 1,
+              "missing": "NaN",
+              "monotone_constraints": "No monotone constraints",
+              "multi_strategy": "one_output_per_tree",
+              "n_estimators": 100,
+              "n_jobs": 1,
+              "num_parallel_tree": 1,
+              "random_state": 719,
+              "reg_alpha": 0,
+              "reg_lambda": 1,
+              "sampling_method": "uniform",
+              "scale_pos_weight": 1,
+              "subsample": 1,
+              "tree_method": "auto",
+              "validate_parameters": 1,
+              "verbosity": "Not applicable or not exposed by native config",
+              "nthread": 1
+            },
+            "fitted_boosting_rounds": 100,
+            "native_booster_config": {
+              "learner": {
+                "generic_param": {
+                  "device": "cpu",
+                  "fail_on_invalid_gpu_id": "0",
+                  "n_jobs": "1",
+                  "nthread": "1",
+                  "random_state": "719",
+                  "seed": "719",
+                  "seed_per_iteration": "0",
+                  "validate_parameters": "1"
+                },
+                "gradient_booster": {
+                  "gbtree_model_param": {
+                    "num_parallel_tree": "1",
+                    "num_trees": "100"
+                  },
+                  "gbtree_train_param": {
+                    "process_type": "default",
+                    "tree_method": "auto",
+                    "updater": "grow_quantile_histmaker",
+                    "updater_seq": "grow_quantile_histmaker"
+                  },
+                  "name": "gbtree",
+                  "specified_updater": false,
+                  "tree_train_param": {
+                    "alpha": "0",
+                    "cache_opt": "1",
+                    "colsample_bylevel": "1",
+                    "colsample_bynode": "1",
+                    "colsample_bytree": "1",
+                    "eta": "0.300000012",
+                    "gamma": "0",
+                    "grow_policy": "depthwise",
+                    "interaction_constraints": "",
+                    "lambda": "1",
+                    "learning_rate": "0.300000012",
+                    "max_bin": "256",
+                    "max_cat_threshold": "64",
+                    "max_cat_to_onehot": "4",
+                    "max_delta_step": "0",
+                    "max_depth": "6",
+                    "max_leaves": "0",
+                    "min_child_weight": "1",
+                    "min_split_loss": "0",
+                    "monotone_constraints": "()",
+                    "refresh_leaf": "1",
+                    "reg_alpha": "0",
+                    "reg_lambda": "1",
+                    "sampling_method": "uniform",
+                    "sketch_ratio": "2",
+                    "sparse_threshold": "0.20000000000000001",
+                    "subsample": "1"
+                  },
+                  "updater": [
+                    {
+                      "hist_train_param": {
+                        "debug_synchronize": "0",
+                        "extmem_single_page": "0",
+                        "max_cached_hist_node": "18446744073709551615"
+                      },
+                      "name": "grow_quantile_histmaker"
+                    }
+                  ]
+                },
+                "learner_model_param": {
+                  "base_score": "[3.4515366E-1]",
+                  "boost_from_average": "1",
+                  "num_class": "0",
+                  "num_feature": "16",
+                  "num_target": "1"
+                },
+                "learner_train_param": {
+                  "booster": "gbtree",
+                  "disable_default_eval_metric": "0",
+                  "multi_strategy": "one_output_per_tree",
+                  "objective": "binary:logistic"
+                },
+                "metrics": [
+                  {
+                    "name": "logloss"
+                  }
+                ],
+                "objective": {
+                  "name": "binary:logistic",
+                  "reg_loss_param": {
+                    "scale_pos_weight": "1"
+                  }
+                }
+              },
+              "version": [
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          "named_importances": {
+            "Pregnancies": 0.06695536524057388,
+            "Glucose": 0.19803081452846527,
+            "BloodPressure": 0.05493216589093208,
+            "SkinThickness": 0.05812046676874161,
+            "Insulin": 0.07811225205659866,
+            "BMI": 0.10055197030305862,
+            "DiabetesPedigreeFunction": 0.07072590291500092,
+            "Age": 0.08496011048555374,
+            "Pregnancies_missing": 0.0,
+            "Glucose_missing": 0.0,
+            "BloodPressure_missing": 0.13729535043239594,
+            "SkinThickness_missing": 0.10378475487232208,
+            "Insulin_missing": 0.046530913561582565,
+            "BMI_missing": 0.0,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.0
+          }
+        },
+        "random_search": {
+          "Balanced Accuracy": 0.7269755747126436,
+          "PR AUC": 0.791339447895265,
+          "Accuracy": 0.7651821862348178,
+          "Precision": 0.6933333333333334,
+          "Recall": 0.5977011494252874,
+          "Specificity": 0.85625,
+          "F1": 0.6419753086419753,
+          "ROC AUC": 0.8482040229885058,
+          "Negative Predictive Value": 0.7965116279069767,
+          "Brier Score": 0.14825254678726196,
+          "TN": 137,
+          "FP": 23,
+          "FN": 35,
+          "TP": 52,
+          "training_cv_balanced_accuracy": 0.7150078369905956,
+          "actual_fitted_settings": {
+            "estimator_parameters": {
+              "objective": "binary:logistic",
+              "base_score": "[3.4515366E-1]",
+              "booster": "gbtree",
+              "callbacks": "No callbacks",
+              "colsample_bylevel": 1,
+              "colsample_bynode": 1,
+              "colsample_bytree": 1.0,
+              "device": "cpu",
+              "early_stopping_rounds": "Early stopping disabled",
+              "enable_categorical": false,
+              "eval_metric": "logloss",
+              "feature_types": "No feature types supplied",
+              "feature_weights": "No feature weights supplied",
+              "gamma": 0,
+              "grow_policy": "depthwise",
+              "importance_type": "Not applicable or not exposed by native config",
+              "interaction_constraints": "No interaction constraints",
+              "learning_rate": 0.1,
+              "max_bin": 256,
+              "max_cat_threshold": 64,
+              "max_cat_to_onehot": 4,
+              "max_delta_step": 0,
+              "max_depth": 2,
+              "max_leaves": 0,
+              "min_child_weight": 1,
+              "missing": "NaN",
+              "monotone_constraints": "No monotone constraints",
+              "multi_strategy": "one_output_per_tree",
+              "n_estimators": 50,
+              "n_jobs": 1,
+              "num_parallel_tree": 1,
+              "random_state": 719,
+              "reg_alpha": 0,
+              "reg_lambda": 1,
+              "sampling_method": "uniform",
+              "scale_pos_weight": 1,
+              "subsample": 0.85,
+              "tree_method": "auto",
+              "validate_parameters": 1,
+              "verbosity": "Not applicable or not exposed by native config",
+              "nthread": 1
+            },
+            "fitted_boosting_rounds": 50,
+            "native_booster_config": {
+              "learner": {
+                "generic_param": {
+                  "device": "cpu",
+                  "fail_on_invalid_gpu_id": "0",
+                  "n_jobs": "1",
+                  "nthread": "1",
+                  "random_state": "719",
+                  "seed": "719",
+                  "seed_per_iteration": "0",
+                  "validate_parameters": "1"
+                },
+                "gradient_booster": {
+                  "gbtree_model_param": {
+                    "num_parallel_tree": "1",
+                    "num_trees": "50"
+                  },
+                  "gbtree_train_param": {
+                    "process_type": "default",
+                    "tree_method": "auto",
+                    "updater": "grow_quantile_histmaker",
+                    "updater_seq": "grow_quantile_histmaker"
+                  },
+                  "name": "gbtree",
+                  "specified_updater": false,
+                  "tree_train_param": {
+                    "alpha": "0",
+                    "cache_opt": "1",
+                    "colsample_bylevel": "1",
+                    "colsample_bynode": "1",
+                    "colsample_bytree": "1",
+                    "eta": "0.100000001",
+                    "gamma": "0",
+                    "grow_policy": "depthwise",
+                    "interaction_constraints": "",
+                    "lambda": "1",
+                    "learning_rate": "0.100000001",
+                    "max_bin": "256",
+                    "max_cat_threshold": "64",
+                    "max_cat_to_onehot": "4",
+                    "max_delta_step": "0",
+                    "max_depth": "2",
+                    "max_leaves": "0",
+                    "min_child_weight": "1",
+                    "min_split_loss": "0",
+                    "monotone_constraints": "()",
+                    "refresh_leaf": "1",
+                    "reg_alpha": "0",
+                    "reg_lambda": "1",
+                    "sampling_method": "uniform",
+                    "sketch_ratio": "2",
+                    "sparse_threshold": "0.20000000000000001",
+                    "subsample": "0.850000024"
+                  },
+                  "updater": [
+                    {
+                      "hist_train_param": {
+                        "debug_synchronize": "0",
+                        "extmem_single_page": "0",
+                        "max_cached_hist_node": "18446744073709551615"
+                      },
+                      "name": "grow_quantile_histmaker"
+                    }
+                  ]
+                },
+                "learner_model_param": {
+                  "base_score": "[3.4515366E-1]",
+                  "boost_from_average": "1",
+                  "num_class": "0",
+                  "num_feature": "16",
+                  "num_target": "1"
+                },
+                "learner_train_param": {
+                  "booster": "gbtree",
+                  "disable_default_eval_metric": "0",
+                  "multi_strategy": "one_output_per_tree",
+                  "objective": "binary:logistic"
+                },
+                "metrics": [
+                  {
+                    "name": "logloss"
+                  }
+                ],
+                "objective": {
+                  "name": "binary:logistic",
+                  "reg_loss_param": {
+                    "scale_pos_weight": "1"
+                  }
+                }
+              },
+              "version": [
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          "named_importances": {
+            "Pregnancies": 0.11233076453208923,
+            "Glucose": 0.23083306849002838,
+            "BloodPressure": 0.06201748922467232,
+            "SkinThickness": 0.04664041846990585,
+            "Insulin": 0.16013726592063904,
+            "BMI": 0.12728916108608246,
+            "DiabetesPedigreeFunction": 0.0749237909913063,
+            "Age": 0.12087830901145935,
+            "Pregnancies_missing": 0.0,
+            "Glucose_missing": 0.0,
+            "BloodPressure_missing": 0.0,
+            "SkinThickness_missing": 0.0,
+            "Insulin_missing": 0.06494971364736557,
+            "BMI_missing": 0.0,
+            "DiabetesPedigreeFunction_missing": 0.0,
+            "Age_missing": 0.0
+          }
+        }
+      }
+    }
+  },
+  "masked_age_error_tables": {
+    "81_19": [
+      {
+        "age_bucket": "18 to 29",
+        "records": 270,
+        "errors": 52,
+        "error_rate": 0.1925925925925926
+      },
+      {
+        "age_bucket": "30 to 44",
+        "records": 161,
+        "errors": 42,
+        "error_rate": 0.2608695652173913
+      },
+      {
+        "age_bucket": "45 to 59",
+        "records": 62,
+        "errors": 23,
+        "error_rate": 0.3709677419354839
+      },
+      {
+        "age_bucket": "60 to 100",
+        "records": 28,
+        "errors": 9,
+        "error_rate": 0.32142857142857145
+      },
+      {
+        "age_bucket": "Missing / Out-of-range",
+        "records": 2,
+        "errors": 1,
+        "error_rate": 0.5
+      }
+    ],
+    "68_32": [
+      {
+        "age_bucket": "18 to 29",
+        "records": 215,
+        "errors": 39,
+        "error_rate": 0.1813953488372093
+      },
+      {
+        "age_bucket": "30 to 44",
+        "records": 134,
+        "errors": 39,
+        "error_rate": 0.291044776119403
+      },
+      {
+        "age_bucket": "45 to 59",
+        "records": 50,
+        "errors": 16,
+        "error_rate": 0.32
+      },
+      {
+        "age_bucket": "60 to 100",
+        "records": 22,
+        "errors": 9,
+        "error_rate": 0.4090909090909091
+      },
+      {
+        "age_bucket": "Missing / Out-of-range",
+        "records": 2,
+        "errors": 1,
+        "error_rate": 0.5
+      }
+    ]
+  },
+  "shared_holdout_curves": {
+    "81_19": {
+      "forest": {
+        "default": {
+          "1": 0.526702786377709,
+          "10": 0.6691176470588236,
+          "20": 0.6954334365325078,
+          "30": 0.6544117647058824,
+          "40": 0.6470588235294117,
+          "50": 0.6470588235294117
+        },
+        "random_search": {
+          "1": 0.6586687306501549,
+          "10": 0.6323529411764706,
+          "20": 0.6807275541795665,
+          "30": 0.6544117647058824,
+          "40": 0.6397058823529411,
+          "50": 0.6602167182662538
+        }
+      },
+      "xgboost": {
+        "default": {
+          "1": 0.5847523219814241,
+          "10": 0.6528637770897833,
+          "20": 0.638157894736842,
+          "30": 0.6586687306501549,
+          "40": 0.6323529411764706,
+          "50": 0.638157894736842
+        },
+        "random_search": {
+          "1": 0.5,
+          "10": 0.651702786377709,
+          "20": 0.6822755417956656,
+          "30": 0.6822755417956656,
+          "40": 0.6807275541795665,
+          "50": 0.6586687306501549
+        }
+      }
+    },
+    "68_32": {
+      "forest": {
+        "default": {
+          "1": 0.6555727554179567,
+          "10": 0.7260061919504643,
+          "20": 0.7070433436532508,
+          "30": 0.6718266253869969,
+          "40": 0.6776315789473684,
+          "50": 0.6923374613003096
+        },
+        "random_search": {
+          "1": 0.6497678018575852,
+          "10": 0.6660216718266254,
+          "20": 0.6528637770897833,
+          "30": 0.6513157894736843,
+          "40": 0.6644736842105263,
+          "50": 0.6644736842105263
+        }
+      },
+      "xgboost": {
+        "default": {
+          "1": 0.5715944272445821,
+          "10": 0.6965944272445821,
+          "20": 0.6687306501547987,
+          "30": 0.68343653250774,
+          "40": 0.6629256965944272,
+          "50": 0.6702786377708978
+        },
+        "random_search": {
+          "1": 0.5,
+          "10": 0.6226780185758514,
+          "20": 0.6280959752321982,
+          "30": 0.673374613003096,
+          "40": 0.6791795665634675,
+          "50": 0.6923374613003096
+        }
+      }
+    }
+  }
+}

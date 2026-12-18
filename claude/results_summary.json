@@ -1,0 +1,1802 @@
+{
+  "data": {
+    "workbook": "../data/MLNN_assignment_data_2026A.xlsx",
+    "sheet": "Data",
+    "records": 776,
+    "groups": 768,
+    "duplicate_groups": {
+      "415": [
+        418,
+        776
+      ],
+      "456": [
+        459,
+        774
+      ],
+      "552": [
+        555,
+        772
+      ],
+      "77": [
+        80,
+        778
+      ],
+      "737": [
+        740,
+        775
+      ],
+      "262": [
+        265,
+        771
+      ],
+      "308": [
+        311,
+        777
+      ],
+      "264": [
+        267,
+        773
+      ]
+    },
+    "class_counts": {
+      "Negative": 505,
+      "Positive": 271
+    }
+  },
+  "cell_audit": {
+    "Pregnancies": {
+      "numeric cells": 708,
+      "actual blanks": 0,
+      "marker '?'": 25,
+      "marker 'n/a'": 0,
+      "marker 'na'": 0,
+      "marker 'missing'": 0,
+      "marker 'null'": 0,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 43,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "Glucose": {
+      "numeric cells": 676,
+      "actual blanks": 0,
+      "marker '?'": 11,
+      "marker 'n/a'": 9,
+      "marker 'na'": 0,
+      "marker 'missing'": 8,
+      "marker 'null'": 6,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 66,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "BloodPressure": {
+      "numeric cells": 679,
+      "actual blanks": 0,
+      "marker '?'": 4,
+      "marker 'n/a'": 9,
+      "marker 'na'": 0,
+      "marker 'missing'": 0,
+      "marker 'null'": 0,
+      "marker 'none'": 8,
+      "marker 'nan'": 0,
+      "marker '-999'": 9,
+      "converted text": 67,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "SkinThickness": {
+      "numeric cells": 776,
+      "actual blanks": 0,
+      "marker '?'": 0,
+      "marker 'n/a'": 0,
+      "marker 'na'": 0,
+      "marker 'missing'": 0,
+      "marker 'null'": 0,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 0,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "Insulin": {
+      "numeric cells": 713,
+      "actual blanks": 0,
+      "marker '?'": 0,
+      "marker 'n/a'": 47,
+      "marker 'na'": 0,
+      "marker 'missing'": 0,
+      "marker 'null'": 0,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 16,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "BMI": {
+      "numeric cells": 670,
+      "actual blanks": 0,
+      "marker '?'": 0,
+      "marker 'n/a'": 0,
+      "marker 'na'": 0,
+      "marker 'missing'": 21,
+      "marker 'null'": 0,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 85,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "DiabetesPedigree": {
+      "numeric cells": 657,
+      "actual blanks": 0,
+      "marker '?'": 0,
+      "marker 'n/a'": 0,
+      "marker 'na'": 0,
+      "marker 'missing'": 0,
+      "marker 'null'": 0,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 119,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "Age": {
+      "numeric cells": 776,
+      "actual blanks": 0,
+      "marker '?'": 0,
+      "marker 'n/a'": 0,
+      "marker 'na'": 0,
+      "marker 'missing'": 0,
+      "marker 'null'": 0,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 0,
+      "failed": 0,
+      "clinically masked": 0
+    },
+    "Outcome": {
+      "numeric cells": 450,
+      "actual blanks": 0,
+      "marker '?'": 0,
+      "marker 'n/a'": 0,
+      "marker 'na'": 0,
+      "marker 'missing'": 0,
+      "marker 'null'": 0,
+      "marker 'none'": 0,
+      "marker 'nan'": 0,
+      "marker '-999'": 0,
+      "converted text": 326,
+      "failed": 0,
+      "clinically masked": 0
+    }
+  },
+  "splits": {
+    "cut A train": {
+      "records": 629,
+      "groups": 622,
+      "positive_rate": 0.3497615262321145
+    },
+    "cut A test": {
+      "records": 147,
+      "groups": 146,
+      "positive_rate": 0.3469387755102041
+    },
+    "cut B train": {
+      "records": 527,
+      "groups": 521,
+      "positive_rate": 0.349146110056926
+    },
+    "cut B test": {
+      "records": 249,
+      "groups": 247,
+      "positive_rate": 0.3493975903614458
+    },
+    "A ∩ B train": {
+      "records": 427,
+      "groups": 422,
+      "positive_rate": 0.35362997658079626
+    },
+    "validation": {
+      "records": 85,
+      "groups": 83,
+      "positive_rate": 0.35294117647058826
+    },
+    "fit A": {
+      "records": 544,
+      "groups": 539,
+      "positive_rate": 0.3492647058823529
+    },
+    "fit B": {
+      "records": 442,
+      "groups": 438,
+      "positive_rate": 0.34841628959276016
+    }
+  },
+  "tracked_rows": {
+    "15": {
+      "raw Age": 500,
+      "masked Age group": "Missing / Out-of-range",
+      "group id": 12,
+      "group size": 1,
+      "cut A": "train",
+      "cut B": "train",
+      "in A ∩ B train": true,
+      "validation": true,
+      "fit A": false,
+      "fit B": false,
+      "search fold (A)": "not in fit A",
+      "search fold (B)": "not in fit B"
+    },
+    "91": {
+      "raw Age": -25,
+      "masked Age group": "Missing / Out-of-range",
+      "group id": 88,
+      "group size": 1,
+      "cut A": "train",
+      "cut B": "train",
+      "in A ∩ B train": true,
+      "validation": true,
+      "fit A": false,
+      "fit B": false,
+      "search fold (A)": "not in fit A",
+      "search fold (B)": "not in fit B"
+    }
+  },
+  "preprocessing": {
+    "parse": "stateless: strips spaces and quotes, decimal comma to point, removes mg/dL, mmHg and kg/m2, markers and the -999 sentinel become missing, the word zero becomes 0",
+    "clinical_mask": {
+      "age_range": [
+        18,
+        100
+      ],
+      "zero_is_missing": [
+        "Insulin",
+        "Glucose",
+        "BMI",
+        "BloodPressure",
+        "SkinThickness"
+      ]
+    },
+    "branch_order": "isna flags first (before any imputer call), then KNN imputation followed by robust scaling",
+    "missing_indicator": {
+      "error_on_new": true,
+      "features": "all",
+      "missing_values": "numpy.nan: a NaN cell is treated as a missing value",
+      "sparse": "auto"
+    },
+    "knn_imputer": {
+      "add_indicator": false,
+      "copy": true,
+      "keep_empty_features": false,
+      "metric": "nan_euclidean",
+      "missing_values": "numpy.nan: a NaN cell is treated as a missing value",
+      "n_neighbors": 7,
+      "weights": "uniform"
+    },
+    "robust_scaler": {
+      "copy": true,
+      "quantile_range": [
+        25.0,
+        75.0
+      ],
+      "unit_variance": false,
+      "with_centering": true,
+      "with_scaling": true
+    },
+    "output_columns": [
+      "Pregnancies missing flag",
+      "Glucose missing flag",
+      "BloodPressure missing flag",
+      "SkinThickness missing flag",
+      "Insulin missing flag",
+      "BMI missing flag",
+      "DiabetesPedigree missing flag",
+      "Age missing flag",
+      "Pregnancies (imputed, scaled)",
+      "Glucose (imputed, scaled)",
+      "BloodPressure (imputed, scaled)",
+      "SkinThickness (imputed, scaled)",
+      "Insulin (imputed, scaled)",
+      "BMI (imputed, scaled)",
+      "DiabetesPedigree (imputed, scaled)",
+      "Age (imputed, scaled)"
+    ]
+  },
+  "search": {
+    "seed": 719,
+    "settings_per_model_and_cut": 25,
+    "folds": "5 stratified group folds, shuffled, random_state 719",
+    "refit_score": "balanced_accuracy",
+    "jobs": 1,
+    "main_fit_tree_count": "library default for each model, resolved per fit as resolved_tree_count",
+    "curve_refit_tree_count": 50,
+    "observation_weights": "equal",
+    "spaces": {
+      "Random forest": {
+        "max_depth": "one of unlimited, 3, 4, 5, 6, 8, 10, 12",
+        "min_samples_split": "integer uniform on 2 to 20",
+        "min_samples_leaf": "integer uniform on 1 to 10",
+        "max_features": "one of sqrt, log2, 0.3, 0.5, 0.8, all features",
+        "criterion": "one of gini, entropy, log_loss",
+        "bootstrap": "one of true, false"
+      },
+      "XGBoost": {
+        "max_depth": "integer uniform on 2 to 8",
+        "learning_rate": "log uniform on 0.01 to 0.4",
+        "subsample": "uniform on 0.6 to 1.0",
+        "colsample_bytree": "uniform on 0.5 to 1.0",
+        "min_child_weight": "log uniform on 0.5 to 20",
+        "gamma": "uniform on 0 to 5",
+        "reg_lambda": "log uniform on 0.1 to 20",
+        "reg_alpha": "log uniform on 0.001 to 5"
+      }
+    }
+  },
+  "metric_order": [
+    "Balanced Accuracy",
+    "PR AUC",
+    "True Negatives",
+    "False Positives",
+    "False Negatives",
+    "True Positives",
+    "ROC AUC",
+    "Log Loss",
+    "Precision",
+    "Recall"
+  ],
+  "selection_rule": "per cut, highest CV balanced accuracy on that cut's fit set folds; validation and test unused",
+  "oof_rule": "selected model, same five folds over the cut's fit set; the validation (curve) slice gets no OOF prediction",
+  "fits": {
+    "A (81/19) | Random forest | default": {
+      "cut": "A (81/19)",
+      "model": "Random forest",
+      "variant": "default",
+      "cv_balanced_accuracy_fit_folds": 0.7197426665254685,
+      "chosen_for_cut": false,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.6666666666666667,
+          "PR AUC": 0.6177841682712722,
+          "True Negatives": 44,
+          "False Positives": 11,
+          "False Negatives": 14,
+          "True Positives": 16,
+          "ROC AUC": 0.753030303030303,
+          "Log Loss": 0.5544136086199315,
+          "Precision": 0.5925925925925926,
+          "Recall": 0.5333333333333333
+        },
+        "test": {
+          "Balanced Accuracy": 0.6865808823529411,
+          "PR AUC": 0.6668722496600612,
+          "True Negatives": 81,
+          "False Positives": 15,
+          "False Negatives": 24,
+          "True Positives": 27,
+          "ROC AUC": 0.8176062091503269,
+          "Log Loss": 0.4983623078354512,
+          "Precision": 0.6428571428571429,
+          "Recall": 0.5294117647058824
+        }
+      },
+      "settings": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "equal observation weights: no class weighting",
+        "criterion": "gini",
+        "max_depth": "unlimited depth: nodes keep splitting until leaves are pure or a minimum size rule stops them",
+        "max_features": "sqrt",
+        "max_leaf_nodes": "unlimited number of leaves",
+        "max_samples": "each bootstrap sample has as many rows as the fit set",
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": "unset: no monotonic constraints on any feature",
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 719,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "A (81/19) | Random forest | tuned": {
+      "cut": "A (81/19)",
+      "model": "Random forest",
+      "variant": "tuned",
+      "cv_balanced_accuracy_fit_folds": 0.7413713862120089,
+      "chosen_for_cut": true,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.6515151515151515,
+          "PR AUC": 0.6782995097712842,
+          "True Negatives": 46,
+          "False Positives": 9,
+          "False Negatives": 16,
+          "True Positives": 14,
+          "ROC AUC": 0.7660606060606061,
+          "Log Loss": 0.5267726429282655,
+          "Precision": 0.6086956521739131,
+          "Recall": 0.4666666666666667
+        },
+        "test": {
+          "Balanced Accuracy": 0.6957720588235294,
+          "PR AUC": 0.6500471377123784,
+          "True Negatives": 79,
+          "False Positives": 17,
+          "False Negatives": 22,
+          "True Positives": 29,
+          "ROC AUC": 0.8233251633986928,
+          "Log Loss": 0.48934069685510934,
+          "Precision": 0.6304347826086957,
+          "Recall": 0.5686274509803921
+        }
+      },
+      "settings": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "equal observation weights: no class weighting",
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "max_leaf_nodes": "unlimited number of leaves",
+        "max_samples": "each bootstrap sample has as many rows as the fit set",
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 12,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": "unset: no monotonic constraints on any feature",
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 719,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "searched_values": {
+        "bootstrap": true,
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "min_samples_split": 12
+      }
+    },
+    "A (81/19) | XGBoost | default": {
+      "cut": "A (81/19)",
+      "model": "XGBoost",
+      "variant": "default",
+      "cv_balanced_accuracy_fit_folds": 0.6973525362702531,
+      "chosen_for_cut": false,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.5893939393939394,
+          "PR AUC": 0.5426465164059969,
+          "True Negatives": 41,
+          "False Positives": 14,
+          "False Negatives": 17,
+          "True Positives": 13,
+          "ROC AUC": 0.686060606060606,
+          "Log Loss": 1.0369402198430862,
+          "Precision": 0.48148148148148145,
+          "Recall": 0.43333333333333335
+        },
+        "test": {
+          "Balanced Accuracy": 0.6899509803921569,
+          "PR AUC": 0.5909831066576741,
+          "True Negatives": 76,
+          "False Positives": 20,
+          "False Negatives": 21,
+          "True Positives": 30,
+          "ROC AUC": 0.7961601307189543,
+          "Log Loss": 0.7571602322447024,
+          "Precision": 0.6,
+          "Recall": 0.5882352941176471
+        }
+      },
+      "settings": {
+        "objective": "binary:logistic",
+        "base_score": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "booster": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "callbacks": "unset: no training callbacks",
+        "colsample_bylevel": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bynode": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bytree": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "device": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "early_stopping_rounds": "unset: no early stopping, every boosting round is kept",
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "feature_weights": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "gamma": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "grow_policy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "importance_type": "unset: gain, the XGBoost default for tree boosters",
+        "interaction_constraints": "unset: no interaction constraints",
+        "learning_rate": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_bin": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_threshold": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_to_onehot": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_delta_step": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_depth": "unlimited depth: nodes keep splitting until leaves are pure or a minimum size rule stops them",
+        "max_leaves": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "min_child_weight": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "missing": "numpy.nan: a NaN cell is treated as missing by the booster (the imputer leaves none)",
+        "monotone_constraints": "unset: no monotonic constraints on any feature",
+        "multi_strategy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "n_estimators": "unset: the XGBoost default number of boosting rounds applies (see resolved_tree_count)",
+        "n_jobs": "unset: thread count comes from nthread = 1",
+        "num_parallel_tree": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "random_state": 719,
+        "reg_alpha": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "reg_lambda": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "sampling_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "scale_pos_weight": 1,
+        "subsample": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "tree_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "validate_parameters": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "verbosity": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "nthread": 1
+      },
+      "native_booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "719",
+            "seed": "719",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "auto",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "1",
+              "eta": "0.300000012",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.300000012",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "1"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.492647E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      }
+    },
+    "A (81/19) | XGBoost | tuned": {
+      "cut": "A (81/19)",
+      "model": "XGBoost",
+      "variant": "tuned",
+      "cv_balanced_accuracy_fit_folds": 0.7343291326908821,
+      "chosen_for_cut": false,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.65,
+          "PR AUC": 0.5973931112229219,
+          "True Negatives": 44,
+          "False Positives": 11,
+          "False Negatives": 15,
+          "True Positives": 15,
+          "ROC AUC": 0.74,
+          "Log Loss": 0.5916851278504094,
+          "Precision": 0.5769230769230769,
+          "Recall": 0.5
+        },
+        "test": {
+          "Balanced Accuracy": 0.7003676470588236,
+          "PR AUC": 0.6344061501191682,
+          "True Negatives": 78,
+          "False Positives": 18,
+          "False Negatives": 21,
+          "True Positives": 30,
+          "ROC AUC": 0.8247549019607843,
+          "Log Loss": 0.49604232614286287,
+          "Precision": 0.625,
+          "Recall": 0.5882352941176471
+        }
+      },
+      "settings": {
+        "objective": "binary:logistic",
+        "base_score": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "booster": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "callbacks": "unset: no training callbacks",
+        "colsample_bylevel": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bynode": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bytree": 0.693250756515877,
+        "device": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "early_stopping_rounds": "unset: no early stopping, every boosting round is kept",
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "feature_weights": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "gamma": 1.1826024523401368,
+        "grow_policy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "importance_type": "unset: gain, the XGBoost default for tree boosters",
+        "interaction_constraints": "unset: no interaction constraints",
+        "learning_rate": 0.11764336511952128,
+        "max_bin": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_threshold": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_to_onehot": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_delta_step": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_depth": 7,
+        "max_leaves": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "min_child_weight": 2.6928925759044526,
+        "missing": "numpy.nan: a NaN cell is treated as missing by the booster (the imputer leaves none)",
+        "monotone_constraints": "unset: no monotonic constraints on any feature",
+        "multi_strategy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "n_estimators": "unset: the XGBoost default number of boosting rounds applies (see resolved_tree_count)",
+        "n_jobs": "unset: thread count comes from nthread = 1",
+        "num_parallel_tree": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "random_state": 719,
+        "reg_alpha": 0.025489273132586487,
+        "reg_lambda": 14.160427210009278,
+        "sampling_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "scale_pos_weight": 1,
+        "subsample": 0.906076114659429,
+        "tree_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "validate_parameters": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "verbosity": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "nthread": 1
+      },
+      "searched_values": {
+        "colsample_bytree": 0.693250756515877,
+        "gamma": 1.1826024523401368,
+        "learning_rate": 0.11764336511952128,
+        "max_depth": 7,
+        "min_child_weight": 2.6928925759044526,
+        "reg_alpha": 0.025489273132586487,
+        "reg_lambda": 14.160427210009278,
+        "subsample": 0.906076114659429
+      },
+      "native_booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "719",
+            "seed": "719",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "auto",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0.0254892725",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "0.693250775",
+              "eta": "0.117643364",
+              "gamma": "1.18260241",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "14.1604271",
+              "learning_rate": "0.117643364",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "7",
+              "max_leaves": "0",
+              "min_child_weight": "2.69289255",
+              "min_split_loss": "1.18260241",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0.0254892725",
+              "reg_lambda": "14.1604271",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.906076133"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.492647E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      }
+    },
+    "B (68/32) | Random forest | default": {
+      "cut": "B (68/32)",
+      "model": "Random forest",
+      "variant": "default",
+      "cv_balanced_accuracy_fit_folds": 0.7167004273754464,
+      "chosen_for_cut": false,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.7015151515151514,
+          "PR AUC": 0.6763606322191467,
+          "True Negatives": 46,
+          "False Positives": 9,
+          "False Negatives": 13,
+          "True Positives": 17,
+          "ROC AUC": 0.7860606060606061,
+          "Log Loss": 0.5120795804085696,
+          "Precision": 0.6538461538461539,
+          "Recall": 0.5666666666666667
+        },
+        "test": {
+          "Balanced Accuracy": 0.7181779480630055,
+          "PR AUC": 0.6595655007173191,
+          "True Negatives": 134,
+          "False Positives": 28,
+          "False Negatives": 34,
+          "True Positives": 53,
+          "ROC AUC": 0.8148857669930467,
+          "Log Loss": 0.5004504793801271,
+          "Precision": 0.654320987654321,
+          "Recall": 0.6091954022988506
+        }
+      },
+      "settings": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "equal observation weights: no class weighting",
+        "criterion": "gini",
+        "max_depth": "unlimited depth: nodes keep splitting until leaves are pure or a minimum size rule stops them",
+        "max_features": "sqrt",
+        "max_leaf_nodes": "unlimited number of leaves",
+        "max_samples": "each bootstrap sample has as many rows as the fit set",
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": "unset: no monotonic constraints on any feature",
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 719,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "B (68/32) | Random forest | tuned": {
+      "cut": "B (68/32)",
+      "model": "Random forest",
+      "variant": "tuned",
+      "cv_balanced_accuracy_fit_folds": 0.7243403001385554,
+      "chosen_for_cut": false,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.7106060606060606,
+          "PR AUC": 0.7059077834460361,
+          "True Negatives": 47,
+          "False Positives": 8,
+          "False Negatives": 13,
+          "True Positives": 17,
+          "ROC AUC": 0.8127272727272727,
+          "Log Loss": 0.4946965961989498,
+          "Precision": 0.68,
+          "Recall": 0.5666666666666667
+        },
+        "test": {
+          "Balanced Accuracy": 0.7150915283099191,
+          "PR AUC": 0.6627150467289668,
+          "True Negatives": 133,
+          "False Positives": 29,
+          "False Negatives": 34,
+          "True Positives": 53,
+          "ROC AUC": 0.8240385979849583,
+          "Log Loss": 0.49072507057542597,
+          "Precision": 0.6463414634146342,
+          "Recall": 0.6091954022988506
+        }
+      },
+      "settings": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "class_weight": "equal observation weights: no class weighting",
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": 0.3,
+        "max_leaf_nodes": "unlimited number of leaves",
+        "max_samples": "each bootstrap sample has as many rows as the fit set",
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 6,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": "unset: no monotonic constraints on any feature",
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 719,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "searched_values": {
+        "bootstrap": false,
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": 0.3,
+        "min_samples_leaf": 5,
+        "min_samples_split": 6
+      }
+    },
+    "B (68/32) | XGBoost | default": {
+      "cut": "B (68/32)",
+      "model": "XGBoost",
+      "variant": "default",
+      "cv_balanced_accuracy_fit_folds": 0.7252539859102707,
+      "chosen_for_cut": false,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.7166666666666667,
+          "PR AUC": 0.7035844377234248,
+          "True Negatives": 44,
+          "False Positives": 11,
+          "False Negatives": 11,
+          "True Positives": 19,
+          "ROC AUC": 0.8024242424242425,
+          "Log Loss": 0.7583160648214263,
+          "Precision": 0.6333333333333333,
+          "Recall": 0.6333333333333333
+        },
+        "test": {
+          "Balanced Accuracy": 0.7372286079182631,
+          "PR AUC": 0.6926856492955374,
+          "True Negatives": 129,
+          "False Positives": 33,
+          "False Negatives": 28,
+          "True Positives": 59,
+          "ROC AUC": 0.8175109975876259,
+          "Log Loss": 0.7192110075756492,
+          "Precision": 0.6413043478260869,
+          "Recall": 0.6781609195402298
+        }
+      },
+      "settings": {
+        "objective": "binary:logistic",
+        "base_score": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "booster": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "callbacks": "unset: no training callbacks",
+        "colsample_bylevel": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bynode": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bytree": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "device": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "early_stopping_rounds": "unset: no early stopping, every boosting round is kept",
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "feature_weights": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "gamma": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "grow_policy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "importance_type": "unset: gain, the XGBoost default for tree boosters",
+        "interaction_constraints": "unset: no interaction constraints",
+        "learning_rate": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_bin": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_threshold": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_to_onehot": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_delta_step": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_depth": "unlimited depth: nodes keep splitting until leaves are pure or a minimum size rule stops them",
+        "max_leaves": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "min_child_weight": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "missing": "numpy.nan: a NaN cell is treated as missing by the booster (the imputer leaves none)",
+        "monotone_constraints": "unset: no monotonic constraints on any feature",
+        "multi_strategy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "n_estimators": "unset: the XGBoost default number of boosting rounds applies (see resolved_tree_count)",
+        "n_jobs": "unset: thread count comes from nthread = 1",
+        "num_parallel_tree": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "random_state": 719,
+        "reg_alpha": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "reg_lambda": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "sampling_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "scale_pos_weight": 1,
+        "subsample": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "tree_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "validate_parameters": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "verbosity": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "nthread": 1
+      },
+      "native_booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "719",
+            "seed": "719",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "auto",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "1",
+              "eta": "0.300000012",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.300000012",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "1"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.484163E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      }
+    },
+    "B (68/32) | XGBoost | tuned": {
+      "cut": "B (68/32)",
+      "model": "XGBoost",
+      "variant": "tuned",
+      "cv_balanced_accuracy_fit_folds": 0.7381792635091623,
+      "chosen_for_cut": true,
+      "resolved_tree_count": 100,
+      "curve_refit_tree_count": 50,
+      "metrics": {
+        "validation": {
+          "Balanced Accuracy": 0.7272727272727273,
+          "PR AUC": 0.6860470323644701,
+          "True Negatives": 47,
+          "False Positives": 8,
+          "False Negatives": 12,
+          "True Positives": 18,
+          "ROC AUC": 0.803030303030303,
+          "Log Loss": 0.5216321839189472,
+          "Precision": 0.6923076923076923,
+          "Recall": 0.6
+        },
+        "test": {
+          "Balanced Accuracy": 0.7292464878671775,
+          "PR AUC": 0.7004121949471689,
+          "True Negatives": 132,
+          "False Positives": 30,
+          "False Negatives": 31,
+          "True Positives": 56,
+          "ROC AUC": 0.8353909465020577,
+          "Log Loss": 0.4835208450878706,
+          "Precision": 0.6511627906976745,
+          "Recall": 0.6436781609195402
+        }
+      },
+      "settings": {
+        "objective": "binary:logistic",
+        "base_score": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "booster": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "callbacks": "unset: no training callbacks",
+        "colsample_bylevel": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bynode": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "colsample_bytree": 0.7979749290948275,
+        "device": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "early_stopping_rounds": "unset: no early stopping, every boosting round is kept",
+        "enable_categorical": false,
+        "eval_metric": "logloss",
+        "feature_types": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "feature_weights": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "gamma": 1.3218140707197812,
+        "grow_policy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "importance_type": "unset: gain, the XGBoost default for tree boosters",
+        "interaction_constraints": "unset: no interaction constraints",
+        "learning_rate": 0.035486242701269856,
+        "max_bin": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_threshold": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_cat_to_onehot": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_delta_step": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "max_depth": 8,
+        "max_leaves": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "min_child_weight": 1.6705426731765691,
+        "missing": "numpy.nan: a NaN cell is treated as missing by the booster (the imputer leaves none)",
+        "monotone_constraints": "unset: no monotonic constraints on any feature",
+        "multi_strategy": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "n_estimators": "unset: the XGBoost default number of boosting rounds applies (see resolved_tree_count)",
+        "n_jobs": "unset: thread count comes from nthread = 1",
+        "num_parallel_tree": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "random_state": 719,
+        "reg_alpha": 0.004884156297378488,
+        "reg_lambda": 0.6426049482364288,
+        "sampling_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "scale_pos_weight": 1,
+        "subsample": 0.9516578621746443,
+        "tree_method": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "validate_parameters": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "verbosity": "unset in the scikit learn wrapper: the library default applies (resolved values are in native_booster_config)",
+        "nthread": 1
+      },
+      "searched_values": {
+        "colsample_bytree": 0.7979749290948275,
+        "gamma": 1.3218140707197812,
+        "learning_rate": 0.035486242701269856,
+        "max_depth": 8,
+        "min_child_weight": 1.6705426731765691,
+        "reg_alpha": 0.004884156297378488,
+        "reg_lambda": 0.6426049482364288,
+        "subsample": 0.9516578621746443
+      },
+      "native_booster_config": {
+        "learner": {
+          "generic_param": {
+            "device": "cpu",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "1",
+            "nthread": "1",
+            "random_state": "719",
+            "seed": "719",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "gbtree_model_param": {
+              "num_parallel_tree": "1",
+              "num_trees": "100"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "auto",
+              "updater": "grow_quantile_histmaker",
+              "updater_seq": "grow_quantile_histmaker"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0.0048841564",
+              "cache_opt": "1",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "1",
+              "colsample_bytree": "0.797974944",
+              "eta": "0.0354862437",
+              "gamma": "1.32181406",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "0.642604947",
+              "learning_rate": "0.0354862437",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "8",
+              "max_leaves": "0",
+              "min_child_weight": "1.67054272",
+              "min_split_loss": "1.32181406",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0.0048841564",
+              "reg_lambda": "0.642604947",
+              "sampling_method": "uniform",
+              "sketch_ratio": "2",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.951657891"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "extmem_single_page": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_quantile_histmaker"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[3.484163E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "16",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "chosen_models": {
+    "A (81/19)": {
+      "model": "Random forest",
+      "variant": "tuned",
+      "feature_importance": {
+        "type": "mean decrease in impurity, normalised to sum to 1",
+        "values": {
+          "Pregnancies missing flag": 0.001719056150377497,
+          "Glucose missing flag": 0.0043690604479948835,
+          "BloodPressure missing flag": 0.0045393563328271465,
+          "SkinThickness missing flag": 0.011712647756788368,
+          "Insulin missing flag": 0.006154244677809563,
+          "BMI missing flag": 0.002382857861780379,
+          "DiabetesPedigree missing flag": 0.0,
+          "Age missing flag": 0.0,
+          "Pregnancies (imputed, scaled)": 0.05557807670476915,
+          "Glucose (imputed, scaled)": 0.3163635905606483,
+          "BloodPressure (imputed, scaled)": 0.048526279126369476,
+          "SkinThickness (imputed, scaled)": 0.11736484659211334,
+          "Insulin (imputed, scaled)": 0.1293493656363926,
+          "BMI (imputed, scaled)": 0.1184787603374696,
+          "DiabetesPedigree (imputed, scaled)": 0.08632654217064374,
+          "Age (imputed, scaled)": 0.09713531564401598
+        }
+      },
+      "masked_age_errors": {
+        "oof_fit_set": {
+          "records": 544,
+          "overall_error_rate": 0.22242647058823528,
+          "groups": {
+            "18–29": {
+              "records": 291,
+              "errors": 52,
+              "error_rate": 0.17869415807560138
+            },
+            "30–39": {
+              "records": 115,
+              "errors": 31,
+              "error_rate": 0.26956521739130435
+            },
+            "40–49": {
+              "records": 77,
+              "errors": 18,
+              "error_rate": 0.23376623376623376
+            },
+            "50–59": {
+              "records": 36,
+              "errors": 12,
+              "error_rate": 0.3333333333333333
+            },
+            "60–100": {
+              "records": 25,
+              "errors": 8,
+              "error_rate": 0.32
+            },
+            "Missing / Out-of-range": {
+              "records": 0,
+              "errors": 0,
+              "error_rate": null
+            }
+          }
+        },
+        "test": {
+          "records": 147,
+          "overall_error_rate": 0.2653061224489796,
+          "groups": {
+            "18–29": {
+              "records": 73,
+              "errors": 13,
+              "error_rate": 0.1780821917808219
+            },
+            "30–39": {
+              "records": 32,
+              "errors": 10,
+              "error_rate": 0.3125
+            },
+            "40–49": {
+              "records": 28,
+              "errors": 12,
+              "error_rate": 0.42857142857142855
+            },
+            "50–59": {
+              "records": 10,
+              "errors": 2,
+              "error_rate": 0.2
+            },
+            "60–100": {
+              "records": 4,
+              "errors": 2,
+              "error_rate": 0.5
+            },
+            "Missing / Out-of-range": {
+              "records": 0,
+              "errors": 0,
+              "error_rate": null
+            }
+          }
+        },
+        "validation": {
+          "records": 85,
+          "overall_error_rate": 0.29411764705882354,
+          "groups": {
+            "18–29": {
+              "records": 36,
+              "errors": 8,
+              "error_rate": 0.2222222222222222
+            },
+            "30–39": {
+              "records": 19,
+              "errors": 6,
+              "error_rate": 0.3157894736842105
+            },
+            "40–49": {
+              "records": 13,
+              "errors": 6,
+              "error_rate": 0.46153846153846156
+            },
+            "50–59": {
+              "records": 10,
+              "errors": 2,
+              "error_rate": 0.2
+            },
+            "60–100": {
+              "records": 5,
+              "errors": 1,
+              "error_rate": 0.2
+            },
+            "Missing / Out-of-range": {
+              "records": 2,
+              "errors": 2,
+              "error_rate": 1.0
+            }
+          }
+        }
+      }
+    },
+    "B (68/32)": {
+      "model": "XGBoost",
+      "variant": "tuned",
+      "feature_importance": {
+        "type": "gain (XGBoost default for tree boosters), normalised to sum to 1",
+        "values": {
+          "Pregnancies missing flag": 0.0,
+          "Glucose missing flag": 0.0,
+          "BloodPressure missing flag": 0.08690687268972397,
+          "SkinThickness missing flag": 0.0720118060708046,
+          "Insulin missing flag": 0.07037027925252914,
+          "BMI missing flag": 0.0,
+          "DiabetesPedigree missing flag": 0.0,
+          "Age missing flag": 0.0,
+          "Pregnancies (imputed, scaled)": 0.07105500251054764,
+          "Glucose (imputed, scaled)": 0.20400434732437134,
+          "BloodPressure (imputed, scaled)": 0.06275664269924164,
+          "SkinThickness (imputed, scaled)": 0.06993196904659271,
+          "Insulin (imputed, scaled)": 0.10334213823080063,
+          "BMI (imputed, scaled)": 0.10067940503358841,
+          "DiabetesPedigree (imputed, scaled)": 0.07902489602565765,
+          "Age (imputed, scaled)": 0.07991663366556168
+        }
+      },
+      "masked_age_errors": {
+        "oof_fit_set": {
+          "records": 442,
+          "overall_error_rate": 0.22171945701357465,
+          "groups": {
+            "18–29": {
+              "records": 234,
+              "errors": 40,
+              "error_rate": 0.17094017094017094
+            },
+            "30–39": {
+              "records": 93,
+              "errors": 27,
+              "error_rate": 0.2903225806451613
+            },
+            "40–49": {
+              "records": 64,
+              "errors": 17,
+              "error_rate": 0.265625
+            },
+            "50–59": {
+              "records": 30,
+              "errors": 8,
+              "error_rate": 0.26666666666666666
+            },
+            "60–100": {
+              "records": 21,
+              "errors": 6,
+              "error_rate": 0.2857142857142857
+            },
+            "Missing / Out-of-range": {
+              "records": 0,
+              "errors": 0,
+              "error_rate": null
+            }
+          }
+        },
+        "test": {
+          "records": 249,
+          "overall_error_rate": 0.24497991967871485,
+          "groups": {
+            "18–29": {
+              "records": 130,
+              "errors": 22,
+              "error_rate": 0.16923076923076924
+            },
+            "30–39": {
+              "records": 54,
+              "errors": 17,
+              "error_rate": 0.3148148148148148
+            },
+            "40–49": {
+              "records": 41,
+              "errors": 12,
+              "error_rate": 0.2926829268292683
+            },
+            "50–59": {
+              "records": 16,
+              "errors": 8,
+              "error_rate": 0.5
+            },
+            "60–100": {
+              "records": 8,
+              "errors": 2,
+              "error_rate": 0.25
+            },
+            "Missing / Out-of-range": {
+              "records": 0,
+              "errors": 0,
+              "error_rate": null
+            }
+          }
+        },
+        "validation": {
+          "records": 85,
+          "overall_error_rate": 0.23529411764705882,
+          "groups": {
+            "18–29": {
+              "records": 36,
+              "errors": 7,
+              "error_rate": 0.19444444444444445
+            },
+            "30–39": {
+              "records": 19,
+              "errors": 3,
+              "error_rate": 0.15789473684210525
+            },
+            "40–49": {
+              "records": 13,
+              "errors": 4,
+              "error_rate": 0.3076923076923077
+            },
+            "50–59": {
+              "records": 10,
+              "errors": 3,
+              "error_rate": 0.3
+            },
+            "60–100": {
+              "records": 5,
+              "errors": 1,
+              "error_rate": 0.2
+            },
+            "Missing / Out-of-range": {
+              "records": 2,
+              "errors": 2,
+              "error_rate": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "age_band_by_bmi_band_positive_rates": {
+    "18–29": {
+      "<18.5": {
+        "records": 4,
+        "positives": 0,
+        "positive_rate": 0.0
+      },
+      "18.5–24.9": {
+        "records": 62,
+        "positives": 1,
+        "positive_rate": 0.016129032258064516
+      },
+      "25.0–29.9": {
+        "records": 95,
+        "positives": 10,
+        "positive_rate": 0.10526315789473684
+      },
+      "30.0–34.9": {
+        "records": 100,
+        "positives": 28,
+        "positive_rate": 0.28
+      },
+      "35.0+": {
+        "records": 122,
+        "positives": 42,
+        "positive_rate": 0.3442622950819672
+      },
+      "Missing / Out-of-range": {
+        "records": 17,
+        "positives": 5,
+        "positive_rate": 0.29411764705882354
+      }
+    },
+    "30–39": {
+      "<18.5": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      },
+      "18.5–24.9": {
+        "records": 17,
+        "positives": 2,
+        "positive_rate": 0.11764705882352941
+      },
+      "25.0–29.9": {
+        "records": 39,
+        "positives": 11,
+        "positive_rate": 0.28205128205128205
+      },
+      "30.0–34.9": {
+        "records": 54,
+        "positives": 32,
+        "positive_rate": 0.5925925925925926
+      },
+      "35.0+": {
+        "records": 47,
+        "positives": 26,
+        "positive_rate": 0.5531914893617021
+      },
+      "Missing / Out-of-range": {
+        "records": 9,
+        "positives": 6,
+        "positive_rate": 0.6666666666666666
+      }
+    },
+    "40–49": {
+      "<18.5": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      },
+      "18.5–24.9": {
+        "records": 6,
+        "positives": 0,
+        "positive_rate": 0.0
+      },
+      "25.0–29.9": {
+        "records": 18,
+        "positives": 11,
+        "positive_rate": 0.6111111111111112
+      },
+      "30.0–34.9": {
+        "records": 46,
+        "positives": 22,
+        "positive_rate": 0.4782608695652174
+      },
+      "35.0+": {
+        "records": 45,
+        "positives": 30,
+        "positive_rate": 0.6666666666666666
+      },
+      "Missing / Out-of-range": {
+        "records": 3,
+        "positives": 1,
+        "positive_rate": 0.3333333333333333
+      }
+    },
+    "50–59": {
+      "<18.5": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      },
+      "18.5–24.9": {
+        "records": 11,
+        "positives": 3,
+        "positive_rate": 0.2727272727272727
+      },
+      "25.0–29.9": {
+        "records": 11,
+        "positives": 6,
+        "positive_rate": 0.5454545454545454
+      },
+      "30.0–34.9": {
+        "records": 12,
+        "positives": 10,
+        "positive_rate": 0.8333333333333334
+      },
+      "35.0+": {
+        "records": 21,
+        "positives": 14,
+        "positive_rate": 0.6666666666666666
+      },
+      "Missing / Out-of-range": {
+        "records": 1,
+        "positives": 1,
+        "positive_rate": 1.0
+      }
+    },
+    "60–100": {
+      "<18.5": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      },
+      "18.5–24.9": {
+        "records": 5,
+        "positives": 1,
+        "positive_rate": 0.2
+      },
+      "25.0–29.9": {
+        "records": 14,
+        "positives": 1,
+        "positive_rate": 0.07142857142857142
+      },
+      "30.0–34.9": {
+        "records": 9,
+        "positives": 5,
+        "positive_rate": 0.5555555555555556
+      },
+      "35.0+": {
+        "records": 5,
+        "positives": 2,
+        "positive_rate": 0.4
+      },
+      "Missing / Out-of-range": {
+        "records": 1,
+        "positives": 0,
+        "positive_rate": 0.0
+      }
+    },
+    "Missing / Out-of-range": {
+      "<18.5": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      },
+      "18.5–24.9": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      },
+      "25.0–29.9": {
+        "records": 1,
+        "positives": 0,
+        "positive_rate": 0.0
+      },
+      "30.0–34.9": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      },
+      "35.0+": {
+        "records": 1,
+        "positives": 1,
+        "positive_rate": 1.0
+      },
+      "Missing / Out-of-range": {
+        "records": 0,
+        "positives": 0,
+        "positive_rate": null
+      }
+    }
+  },
+  "charts": [
+    "charts/records_by_outcome.png",
+    "charts/outcome_ecdf_grid.png",
+    "charts/spearman_masked_lower_triangle.png",
+    "charts/age_band_by_bmi_band_positive_rate.png",
+    "charts/confusion_cut_A_random_forest_default.png",
+    "charts/confusion_cut_A_random_forest_tuned.png",
+    "charts/confusion_cut_A_xgboost_default.png",
+    "charts/confusion_cut_A_xgboost_tuned.png",
+    "charts/confusion_cut_B_random_forest_default.png",
+    "charts/confusion_cut_B_random_forest_tuned.png",
+    "charts/confusion_cut_B_xgboost_default.png",
+    "charts/confusion_cut_B_xgboost_tuned.png",
+    "charts/feature_importance_cut_A.png",
+    "charts/feature_importance_cut_B.png",
+    "charts/masked_age_errors_cut_A.png",
+    "charts/masked_age_errors_cut_B.png",
+    "charts/learning_curves_validation.png"
+  ]
+}
